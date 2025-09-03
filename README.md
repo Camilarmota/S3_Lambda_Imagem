@@ -14,4 +14,4 @@ Quando uma imagem é enviada para um bucket do S3, a função Lambda é disparad
 5. A imagem processada é salva no bucket `imagens-processadas`.
 
 ```plaintext
-[Usuário] → [S3 Bucket Upload] → [Evento] → [Lambda] → [S3 Bucket Processadas]
+
